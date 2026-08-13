@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Phonebook</title>
+
+    <link rel="stylesheet" href="Css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Phonebook</h1>
+
+        <!-- Contact Form -->
+        <form id="contactForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter name"
+                required
+            >
+
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Enter phone number"
+                required
+            >
+
+            <button type="submit" id="submitBtn">
+                Add Contact
+            </button>
+
+        </form>
+
+        <!-- Search -->
+        <input
+            type="text"
+            id="search"
+            placeholder="Search by name or phone number..."
+        >
+
+        <p id="loading">Loading contacts...</p>
+
+        <p id="error"></p>
+
+        <!-- Contact List -->
+        <div id="contactList"></div>
+
+    </div>
+
+    <script src="JS/script.js"></script>
+
+</body>
+</html>
